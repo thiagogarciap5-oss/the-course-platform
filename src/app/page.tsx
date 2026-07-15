@@ -65,7 +65,7 @@ export default function Home() {
                 Explore All Courses
               </Link>
               <Link 
-                href="/courses/roblox-studio-mastery" 
+                href="/courses/python-mastery" 
                 className="px-8 py-4 bg-white/10 hover:bg-white/20 rounded-xl font-semibold text-lg transition-colors backdrop-blur-sm border border-white/10"
               >
                 Start with Roblox Studio
@@ -243,7 +243,7 @@ export default function Home() {
                 Join thousands of learners mastering new skills. Your first lesson is waiting.
               </p>
               <Link 
-                href="/courses/roblox-studio-mastery"
+                href="/courses/python-mastery"
                 className="inline-flex items-center gap-2 px-8 py-4 bg-white text-gray-900 hover:bg-gray-100 rounded-xl font-semibold text-lg transition-colors"
               >
                 Start Learning Now
