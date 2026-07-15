@@ -1,7 +1,11 @@
+'use client';
+
 import Link from "next/link";
+import { useAuth } from "@/context/AuthContext";
 import { courses, categories } from "@/data/courses";
 
 export default function Home() {
+  const { user } = useAuth();
   const featuredCourses = courses.filter(c => c.featured);
   
   return (
@@ -21,9 +25,15 @@ export default function Home() {
           <div className="flex items-center gap-6">
             <Link href="/courses" className="hover:text-purple-400 transition-colors">Courses</Link>
             <Link href="/about" className="hover:text-purple-400 transition-colors">About</Link>
-            <button className="px-5 py-2 bg-purple-600 hover:bg-purple-700 rounded-lg font-medium transition-colors">
-              Start Learning
-            </button>
+            {user ? (
+              <Link href="/profile" className="px-5 py-2 bg-purple-600 hover:bg-purple-700 rounded-lg font-medium transition-colors">
+                My Profile
+              </Link>
+            ) : (
+              <Link href="/auth/login" className="px-5 py-2 bg-purple-600 hover:bg-purple-700 rounded-lg font-medium transition-colors">
+                Sign In
+              </Link>
+            )}
           </div>
         </nav>
         
